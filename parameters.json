@@ -1,0 +1,12 @@
+{
+  "space_intervals": 80,
+  "time_steps": 20,
+  "grading": 3,
+  "final_time": 1.0,
+  "diffusivity": 0.1,
+  "deposition_rate": 0.15,
+  "alpha_min": 0.73,
+  "alpha_max": 0.75,
+  "critical_deposition": 1.0,
+  "sigma": 0.4
+}
